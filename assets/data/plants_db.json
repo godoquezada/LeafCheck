@@ -1,0 +1,486 @@
+{
+  "schema_version": 2,
+  "plants": [
+    {
+      "class_idx": 0,
+      "id": "02_PG",
+      "label": "Psidium guajava",
+      "common_name": "Bayabas (Guava)",
+      "scientific_name": "Psidium guajava L.",
+      "is_herbal": true,
+      "is_edible": true,
+      "is_toxic": false,
+      "toxicity_note": "Leaves are non-toxic in normal decoctions and mouthwashes; ripe fruit is edible. Excessive consumption of concentrated leaf extracts may cause mild constipation due to tannins.",
+      "description": "Opposite, leathery, elliptical to oblong leaves with deeply impressed parallel lateral veins on the upper surface and fine hairs beneath. Decoctions are widely used as an antiseptic wash for minor wounds and oral care.",
+      "benefits": [
+        "Traditionally boiled into decoctions used as an antiseptic wash for minor cuts, wounds, and skin blemishes.",
+        "Commonly used as a warm rinse or gargle for minor gum irritation and oral hygiene.",
+        "Ripe guava fruit is widely eaten for vitamin C, dietary fiber, and everyday nutrition."
+      ],
+      "herbal_reason": "Included as a traditional medicinal leaf species due to its long-standing use in folk washes, gargles, and herbal decoctions.",
+      "edible_reason": "Marked edible because the ripe fruit is a common food and leaf infusions are brewed in traditional preparations.",
+      "toxicity_reason": "Considered non-toxic in standard culinary and decoction amounts, though high tannin levels in concentrated leaf extracts can cause mild constipation.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Psidium guajava",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1214286-2"
+        },
+        {
+          "title": "USDA PLANTS — Psidium guajava",
+          "url": "https://plants.usda.gov/home/plantProfile?symbol=PSGU"
+        }
+      ]
+    },
+    {
+      "class_idx": 1,
+      "id": "04_VN",
+      "label": "Vitex negundo",
+      "common_name": "Lagundi (Five-Leaved Chaste Tree)",
+      "scientific_name": "Vitex negundo L.",
+      "is_herbal": true,
+      "is_edible": false,
+      "is_toxic": false,
+      "toxicity_note": "Generally well tolerated in standard herbal decoctions. Avoid excessive internal use during pregnancy and consult a healthcare professional before giving to young children.",
+      "description": "Palmately compound leaf typically bearing 3 to 5 lanceolate leaflets with acuminate tips and silvery-pubescent undersides. Widely recognized in Philippine traditional medicine for relieving cough, mild asthma, and fever.",
+      "benefits": [
+        "Widely used in Philippine herbal medicine to help ease cough, colds, and mild respiratory discomfort.",
+        "Traditionally prepared as a decoction or syrup for mild bronchospasm and fever relief.",
+        "Frequently applied in warm poultices or baths in folk practice for body aches and stiffness."
+      ],
+      "herbal_reason": "Recognized as a core medicinal herb in Philippine traditional practice and herbal formulations for respiratory and fever relief.",
+      "edible_reason": "Not classified as a regular food or salad green—it is prepared as a medicinal decoction or herbal formulation rather than eaten as a meal.",
+      "toxicity_reason": "Generally non-toxic at standard herbal doses, with precautions advised during pregnancy and for young children.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Vitex negundo",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:865884-1"
+        },
+        {
+          "title": "PubMed — Vitex negundo Pharmacological Studies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Vitex+negundo+medicinal"
+        }
+      ]
+    },
+    {
+      "class_idx": 2,
+      "id": "06_BB",
+      "label": "Blumea balsamifera",
+      "common_name": "Sambong (Ngai Camphor)",
+      "scientific_name": "Blumea balsamifera (L.) DC.",
+      "is_herbal": true,
+      "is_edible": false,
+      "is_toxic": false,
+      "toxicity_note": "Non-toxic at traditional herbal tea doses. Use with medical guidance if you have chronic kidney disease or are taking prescription diuretics.",
+      "description": "Large, oblong-lanceolate, softly hairy aromatic leaf with finely serrated margins and a strong camphoraceous scent when crushed. Traditionally used as a diuretic and herbal support for urinary tract wellness.",
+      "benefits": [
+        "Well known in Philippine herbal medicine as a natural diuretic supporting urine output and fluid balance.",
+        "Traditionally brewed into teas or decoctions to support urinary tract comfort and mild kidney stone care.",
+        "Used in traditional steam inhalation and compresses for nasal congestion and body tension."
+      ],
+      "herbal_reason": "Classified as herbal because its leaves are widely used in traditional decoctions and herbal preparations for diuretic and wellness support.",
+      "edible_reason": "Not treated as a culinary vegetable—its strong camphor-like aroma makes it suited for herbal infusions rather than regular food consumption.",
+      "toxicity_reason": "Non-toxic at typical herbal tea amounts, though medical advice is important for people with kidney issues or those on diuretic medications.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Blumea balsamifera",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:185355-1"
+        },
+        {
+          "title": "PubMed — Blumea balsamifera Herbal Monograph",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Blumea+balsamifera"
+        }
+      ]
+    },
+    {
+      "class_idx": 3,
+      "id": "08_CA",
+      "label": "Coleus amboinicus",
+      "common_name": "Suganda / Oregano (Cuban Oregano)",
+      "scientific_name": "Coleus amboinicus Lour.",
+      "is_herbal": true,
+      "is_edible": true,
+      "is_toxic": false,
+      "toxicity_note": "Safe for culinary and traditional herbal use. Fresh sap may occasionally cause mild contact sensitivity in individuals allergic to Lamiaceae herbs.",
+      "description": "Thick, succulent, velvety-hairy heart-shaped to ovate leaves with scalloped margins and a pungent oregano-thyme aroma. Used as a culinary herb and squeezed for traditional cough and throat remedies.",
+      "benefits": [
+        "Commonly used in home remedies for soothing coughs, sore throats, and mild nasal congestion.",
+        "Adds aromatic herbal flavor to soups, meats, and savory dishes in small culinary amounts.",
+        "Traditionally applied topically or mixed with warm water/honey in folk wellness routines."
+      ],
+      "herbal_reason": "Marked herbal due to widespread traditional use of its aromatic leaves for throat, cough, and digestive comfort.",
+      "edible_reason": "Marked edible because small amounts of the leaves are used as a culinary seasoning and traditional herbal drink.",
+      "toxicity_reason": "Non-toxic in normal culinary and herbal amounts, with only occasional mild skin sensitivity in sensitive individuals.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Coleus amboinicus",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:445907-1"
+        },
+        {
+          "title": "PubMed — Coleus amboinicus / Plectranthus amboinicus",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Plectranthus+amboinicus"
+        }
+      ]
+    },
+    {
+      "class_idx": 4,
+      "id": "10_PP",
+      "label": "Peperomia pellucida",
+      "common_name": "Pansit-Pansitan (Pepper Elder)",
+      "scientific_name": "Peperomia pellucida (L.) Kunth",
+      "is_herbal": true,
+      "is_edible": true,
+      "is_toxic": false,
+      "toxicity_note": "Safe as a fresh salad green or herbal decoction when harvested from clean, uncontaminated soil. Wash thoroughly before eating.",
+      "description": "Small, translucent-green, heart-shaped succulent leaves on delicate branching stems with a mild peppery crispness. Recognized in Philippine herbal medicine for supporting joint comfort and uric acid balance.",
+      "benefits": [
+        "Traditionally used in Philippine herbal medicine to support joint comfort and healthy uric acid levels.",
+        "Eaten fresh in salads or lightly cooked for its crisp texture and mild peppery taste.",
+        "Brewed as a mild herbal infusion in traditional wellness practices."
+      ],
+      "herbal_reason": "Included as a medicinal herb due to its established role in traditional remedies for joint and metabolic comfort.",
+      "edible_reason": "Marked edible because the tender leaves and stems are commonly eaten fresh in salads or boiled as an infusion when clean.",
+      "toxicity_reason": "Non-toxic when sourced from clean soil and washed properly, avoiding contaminated roadside or polluted sites.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Peperomia pellucida",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196608-2"
+        },
+        {
+          "title": "USDA PLANTS — Peperomia pellucida",
+          "url": "https://plants.usda.gov/home/plantProfile?symbol=PEPE4"
+        }
+      ]
+    },
+    {
+      "class_idx": 5,
+      "id": "12_GS",
+      "label": "Gliricidia sepium",
+      "common_name": "Kakawate / Madre de Cacao",
+      "scientific_name": "Gliricidia sepium (Jacq.) Kunth ex Walp.",
+      "is_herbal": true,
+      "is_edible": false,
+      "is_toxic": true,
+      "toxicity_note": "Primarily used externally as a traditional wash or poultice for skin irritation and pests. Avoid internal ingestion—raw seeds, bark, and leaves contain compounds (such as coumarin derivatives) that can be toxic if eaten in quantity, especially to pets and livestock.",
+      "description": "Odd-pinnately compound leaves with ovate-lanceolate leaflets tapering to a pointed tip and a slightly unpleasant odor when crushed. Traditionally used in topical herbal washes and agroforestry.",
+      "benefits": [
+        "Traditionally used externally as a bath or wash for minor skin itchiness and rashes.",
+        "Applied in folk practice to repel insects and pests around yards and livestock areas.",
+        "Valued in agriculture and agroforestry for nitrogen fixation, shade, and soil enrichment."
+      ],
+      "herbal_reason": "Included in the herbal reference set because of its well-known traditional external uses as a skin wash and pest deterrent.",
+      "edible_reason": "Not edible for humans—it is an external/agroforestry plant and should not be eaten as food.",
+      "toxicity_reason": "Marked Toxic / Caution because internal consumption of parts of the plant (especially seeds, bark, or large amounts of foliage) can cause toxicity, particularly in pets and animals.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Gliricidia sepium",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:497676-1"
+        },
+        {
+          "title": "PubMed — Gliricidia sepium Ethnobotany and Pharmacology",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gliricidia+sepium"
+        }
+      ]
+    },
+    {
+      "class_idx": 6,
+      "id": "14_CO",
+      "label": "Corchorus olitorius",
+      "common_name": "Saluyot (Jute Mallow)",
+      "scientific_name": "Corchorus olitorius L.",
+      "is_herbal": true,
+      "is_edible": true,
+      "is_toxic": false,
+      "toxicity_note": "Widely eaten as a nutritious leafy vegetable and traditional herbal green. Wash well before cooking; consult a healthcare provider if managing potassium or oxalate restrictions.",
+      "description": "Alternate, oblong to lance-shaped green leaves with toothed margins and distinctive basal stipules, releasing a mucilaginous texture when cooked. Valued in Philippine cuisine and traditional nutrition.",
+      "benefits": [
+        "Rich source of dietary fiber, vitamins, and minerals that support digestion and daily nutrition.",
+        "A staple leafy green in Philippine dishes like sinigang and dinengdeng.",
+        "Traditionally valued for soothing mild digestive discomfort thanks to its natural mucilage."
+      ],
+      "herbal_reason": "Classified as herbal because of its long-standing nutritional and traditional digestive wellness uses.",
+      "edible_reason": "Marked edible as a widely consumed leafy vegetable in everyday cooking.",
+      "toxicity_reason": "Non-toxic for normal food consumption, with routine washing and dietary guidance for anyone on potassium or oxalate limits.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Corchorus olitorius",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833519-1"
+        },
+        {
+          "title": "PubMed — Corchorus olitorius Nutritional and Medicinal Review",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Corchorus+olitorius"
+        }
+      ]
+    },
+    {
+      "class_idx": 7,
+      "id": "16_MC",
+      "label": "Momordica charantia",
+      "common_name": "Ampalaya (Bitter Melon)",
+      "scientific_name": "Momordica charantia L.",
+      "is_herbal": true,
+      "is_edible": true,
+      "is_toxic": false,
+      "toxicity_note": "Young shoots and fruits are edible when cooked. Avoid consuming mature seeds or large raw extracts, especially during pregnancy or alongside blood-glucose-lowering medications.",
+      "description": "Deeply palmately 5- to 7-lobed, thin climbing vine leaves with toothed margins and wavy lobes. Young leaves are cooked as greens and valued in traditional herbal regimens for metabolic wellness.",
+      "benefits": [
+        "Widely used in traditional herbal wellness to support healthy blood sugar and metabolic balance.",
+        "Young shoots and leaves provide micronutrients and antioxidants in cooked dishes.",
+        "Commonly included in balanced home meals alongside the bitter melon fruit."
+      ],
+      "herbal_reason": "Marked herbal because both the plant and fruit are widely used in traditional herbal practices for metabolic and digestive support.",
+      "edible_reason": "Marked edible because young shoots, leaves, and fruit are standard cooked food ingredients.",
+      "toxicity_reason": "Non-toxic as a cooked vegetable in normal portions, though large raw extracts, mature seeds, or use with blood-sugar medications require caution.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Momordica charantia",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293412-1"
+        },
+        {
+          "title": "USDA PLANTS — Momordica charantia",
+          "url": "https://plants.usda.gov/home/plantProfile?symbol=MOCH2"
+        }
+      ]
+    },
+    {
+      "class_idx": 8,
+      "id": "18_EH",
+      "label": "Euphorbia hirta",
+      "common_name": "Tawa-Tawa (Asthma Weed)",
+      "scientific_name": "Euphorbia hirta L.",
+      "is_herbal": true,
+      "is_edible": false,
+      "is_toxic": false,
+      "toxicity_note": "Traditionally brewed in small herbal decoctions, though high doses or concentrated extracts may cause mild stomach upset. Do not use as a substitute for medical care in severe respiratory illness or febrile infections.",
+      "description": "Opposite, lance-shaped to oblong leaves with fine teeth and hairy stems that exude milky white sap when broken. Commonly referenced in Philippine folk medicine for respiratory discomfort and herbal decoctions.",
+      "benefits": [
+        "Traditionally brewed into decoctions in Philippine folk medicine for respiratory comfort and cough support.",
+        "Commonly referenced in community herbal practices during fever or seasonal illnesses.",
+        "Used in traditional topical preparations for minor skin irritation."
+      ],
+      "herbal_reason": "Included as herbal because of its frequent traditional use in folk decoctions for respiratory and general wellness support.",
+      "edible_reason": "Not treated as a regular food or salad green—it is used in small herbal decoctions rather than eaten as food.",
+      "toxicity_reason": "Generally non-toxic in small traditional decoctions, though concentrated extracts or large amounts can irritate the stomach and should never replace medical care.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Euphorbia hirta",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346848-1"
+        },
+        {
+          "title": "PubMed — Euphorbia hirta Pharmacological Studies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Euphorbia+hirta"
+        }
+      ]
+    },
+    {
+      "class_idx": 9,
+      "id": "20_CR",
+      "label": "Carmona retusa",
+      "common_name": "Tsaang Gubat (Philippine Tea)",
+      "scientific_name": "Carmona retusa (Vahl) Masam. [syn. Ehretia microphylla Lam.]",
+      "is_herbal": true,
+      "is_edible": true,
+      "is_toxic": false,
+      "toxicity_note": "Leaves are widely consumed as a mild herbal infusion. Ensure proper washing before steeping to remove dust or environmental residues.",
+      "description": "Small, glossy, dark-green obovate leaves clustered along woody twigs, often showing tiny white dots on the upper surface and slightly toothed tips. Steeped as an herbal tea for mild stomach discomfort and oral rinse.",
+      "benefits": [
+        "Traditionally steeped as an herbal tea to help ease mild stomach cramps, gas, and digestive discomfort.",
+        "Used as a gentle herbal mouthwash or rinse in traditional care.",
+        "Easily prepared as a warm infusion from cleaned leaves."
+      ],
+      "herbal_reason": "Recognized as a classic Philippine medicinal herb, especially for mild gastrointestinal and stomach comfort.",
+      "edible_reason": "Marked edible because the leaves are steeped into a consumable herbal tea infusion when properly washed.",
+      "toxicity_reason": "Non-toxic when prepared as a standard herbal tea from clean leaves.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Carmona retusa",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:114326-1"
+        },
+        {
+          "title": "PubMed — Carmona retusa / Ehretia microphylla",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Carmona+retusa"
+        }
+      ]
+    },
+    {
+      "class_idx": 10,
+      "id": "22_MC_YB",
+      "label": "Mentha cordifolia",
+      "common_name": "Yerba Buena (Philippine Mint)",
+      "scientific_name": "Mentha cordifolia Opiz ex Fresen.",
+      "is_herbal": true,
+      "is_edible": true,
+      "is_toxic": false,
+      "toxicity_note": "Safe in culinary and herbal tea amounts. Concentrated mint oils should be kept away from infants and young children.",
+      "description": "Opposite, wrinkled ovate leaves with rounded-toothed margins and a refreshing mint aroma. Widely used in Philippine traditional remedies for mild headaches, stomachaches, and herbal teas.",
+      "benefits": [
+        "Traditionally used in Philippine remedies for mild headaches, body aches, and upset stomach.",
+        "Brewed into refreshing mint teas to soothe digestion and throat discomfort.",
+        "Used in culinary drinks, garnishes, and cooling herbal infusions."
+      ],
+      "herbal_reason": "Marked herbal due to its common use in traditional teas and remedies for mild pain and digestive relief.",
+      "edible_reason": "Marked edible because the aromatic leaves are used in teas, beverages, and food preparation.",
+      "toxicity_reason": "Non-toxic in normal culinary and tea amounts, with caution around concentrated mint oils for young children.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Mentha cordifolia",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:450833-1"
+        },
+        {
+          "title": "PubMed — Mentha cordifolia Studies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Mentha+cordifolia"
+        }
+      ]
+    },
+    {
+      "class_idx": 11,
+      "id": "24_JC",
+      "label": "Jatropha curcas",
+      "common_name": "Tuba-Tuba (Physic Nut)",
+      "scientific_name": "Jatropha curcas L.",
+      "is_herbal": true,
+      "is_edible": false,
+      "is_toxic": true,
+      "toxicity_note": "CAUTION: Toxic if ingested—seeds, sap, and leaves contain phorbol esters and curcin that can cause severe vomiting, diarrhea, abdominal pain, and skin or eye irritation from sap contact.",
+      "description": "Alternate, broadly ovate to shallowly 3- to 5-lobed leaves with long petioles and pale sap when cut. Referenced in traditional external applications, but unsafe for internal consumption.",
+      "benefits": [
+        "Referenced in traditional folk medicine for limited external applications and minor skin or wound care.",
+        "Cultivated in some regions for oilseed, fencing, and non-food industrial uses."
+      ],
+      "herbal_reason": "Listed with herbal reference notes because of historical folk mentions, though internal use is unsafe and strongly discouraged.",
+      "edible_reason": "Not edible—eating seeds, leaves, or sap is hazardous and can cause acute gastrointestinal distress.",
+      "toxicity_reason": "Marked Toxic / Caution because it contains toxic compounds (such as phorbol esters and curcin) that can trigger severe vomiting, diarrhea, and sap irritation.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Jatropha curcas",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:348640-1"
+        },
+        {
+          "title": "PubMed — Jatropha curcas Toxicity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Jatropha+curcas+toxicity"
+        }
+      ]
+    },
+    {
+      "class_idx": 12,
+      "id": "26_OB",
+      "label": "Ocimum basilicum",
+      "common_name": "Balanoy / Sulasi (Sweet Basil)",
+      "scientific_name": "Ocimum basilicum L.",
+      "is_herbal": true,
+      "is_edible": true,
+      "is_toxic": false,
+      "toxicity_note": "Safe in normal culinary and herbal tea amounts. Concentrated essential oils should be diluted and used cautiously during pregnancy.",
+      "description": "Opposite, smooth or lightly toothed ovate leaves with an aromatic, slightly sweet clove-like scent. Used both as a culinary herb and in traditional herbal teas for digestion and mild discomfort.",
+      "benefits": [
+        "Used in traditional herbal teas to support digestion and ease mild bloating or discomfort.",
+        "Provides aromatic compounds and antioxidants in culinary cooking.",
+        "Popular for adding fresh fragrance and flavor to meals and infusions."
+      ],
+      "herbal_reason": "Included as herbal because of its traditional use in soothing herbal teas and mild digestive remedies.",
+      "edible_reason": "Marked edible as a widely used culinary herb and tea ingredient.",
+      "toxicity_reason": "Non-toxic in normal food and herbal tea amounts, with standard caution for concentrated essential oils during pregnancy.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Ocimum basilicum",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:452509-1"
+        },
+        {
+          "title": "USDA PLANTS — Ocimum basilicum",
+          "url": "https://plants.usda.gov/home/plantProfile?symbol=OCBA"
+        }
+      ]
+    },
+    {
+      "class_idx": 13,
+      "id": "28_NO",
+      "label": "Nerium oleander",
+      "common_name": "Adelfa (Oleander)",
+      "scientific_name": "Nerium oleander L.",
+      "is_herbal": false,
+      "is_edible": false,
+      "is_toxic": true,
+      "toxicity_note": "HIGH TOXICITY WARNING: All parts of Nerium oleander (leaves, stems, sap, flowers, and smoke from burning) contain potent cardiac glycosides (such as oleandrin) and are dangerously poisonous if ingested or handled carelessly. Do NOT consume or prepare as herbal medicine.",
+      "description": "Narrow, leathery, lance-shaped leaves typically arranged in whorls of three along woody stems, often exuding milky sap. Included as a reference/lookalike class—do not ingest or treat as a safe edible herb.",
+      "benefits": [
+        "Grown primarily as an ornamental garden shrub—not recommended for medicinal or home remedy use."
+      ],
+      "herbal_reason": "Not classified as a medicinal herb in LeafCheck because of its high toxicity risk.",
+      "edible_reason": "Strictly not edible—ingesting any part of the plant can be dangerous.",
+      "toxicity_reason": "Marked Toxic / Caution because all parts contain potent cardiac glycosides that can seriously affect the heart and nervous system if ingested.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Nerium oleander",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80343-1"
+        },
+        {
+          "title": "PubMed — Nerium oleander Cardiac Glycoside Toxicity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nerium+oleander+toxicity"
+        }
+      ]
+    },
+    {
+      "class_idx": 14,
+      "id": "30_LS",
+      "label": "Lagerstroemia speciosa",
+      "common_name": "Banaba (Queen's Crape Myrtle)",
+      "scientific_name": "Lagerstroemia speciosa (L.) Pers.",
+      "is_herbal": true,
+      "is_edible": false,
+      "is_toxic": false,
+      "toxicity_note": "Widely brewed as a traditional herbal tea; consult a healthcare professional before regular use if taking diabetes or blood-pressure medications, as it may influence blood sugar levels.",
+      "description": "Opposite or sub-opposite, oblong to elliptic leaves with smooth margins and prominent lateral veins that often turn reddish or golden before shedding. Commonly steeped as a traditional herbal decoction.",
+      "benefits": [
+        "Widely brewed as a traditional herbal tea in the Philippines to support healthy blood sugar levels.",
+        "Valued in herbal wellness routines for metabolic and general health support.",
+        "Easy to prepare as a warm leaf decoction or tea."
+      ],
+      "herbal_reason": "Marked herbal due to its well-known role in traditional herbal teas supporting metabolic and blood-sugar wellness.",
+      "edible_reason": "Not treated as a culinary vegetable—it is steeped as a medicinal herbal tea rather than eaten as food.",
+      "toxicity_reason": "Generally non-toxic as a traditional tea, though anyone taking diabetes or blood-pressure drugs should consult a doctor first.",
+      "reference_links": [
+        {
+          "title": "Kew Plants of the World Online — Lagerstroemia speciosa",
+          "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553463-1"
+        },
+        {
+          "title": "PubMed — Lagerstroemia speciosa Studies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lagerstroemia+speciosa"
+        }
+      ]
+    },
+    {
+      "class_idx": 15,
+      "id": "32_non_target_leaf",
+      "label": "non_target_leaf",
+      "common_name": "Non-Target Leaf",
+      "scientific_name": "Unrecognized Plant Foliage",
+      "is_herbal": false,
+      "is_edible": false,
+      "is_toxic": null,
+      "toxicity_note": "Unknown plant species—do not assume edibility or medicinal safety from an unidentified leaf.",
+      "description": "The captured image appears to show a leaf outside the 15 medicinal leaf species supported by LeafCheck. Try capturing a clearer, well-lit photo of a target leaf or verify the species with a trusted botanical reference.",
+      "benefits": [],
+      "herbal_reason": "Not a supported medicinal species in LeafCheck.",
+      "edible_reason": "Edibility is unknown for unidentified leaves.",
+      "toxicity_reason": "Safety is unknown—never assume an unidentified plant is safe to eat or use.",
+      "reference_links": []
+    },
+    {
+      "class_idx": 16,
+      "id": "34_not_a_leaf",
+      "label": "not_a_leaf",
+      "common_name": "Not a Leaf",
+      "scientific_name": "Non-Leaf Object / Scene",
+      "is_herbal": false,
+      "is_edible": false,
+      "is_toxic": null,
+      "toxicity_note": "No leaf detected—this classification indicates the input is not a leaf sample.",
+      "description": "The image does not appear to contain a leaf subject. Point the camera directly at a single leaf against a clean background with good lighting and scan again.",
+      "benefits": [],
+      "herbal_reason": "Not applicable—no leaf detected.",
+      "edible_reason": "Not applicable—no leaf detected.",
+      "toxicity_reason": "Not applicable—no leaf detected.",
+      "reference_links": []
+    }
+  ]
+}

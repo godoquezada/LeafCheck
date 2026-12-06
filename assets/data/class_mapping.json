@@ -1,0 +1,87 @@
+[
+  {
+    "class_idx": 0,
+    "folder": "02_PG",
+    "label": "Psidium guajava"
+  },
+  {
+    "class_idx": 1,
+    "folder": "04_VN",
+    "label": "Vitex negundo"
+  },
+  {
+    "class_idx": 2,
+    "folder": "06_BB",
+    "label": "Blumea balsamifera"
+  },
+  {
+    "class_idx": 3,
+    "folder": "08_CA",
+    "label": "Coleus amboinicus"
+  },
+  {
+    "class_idx": 4,
+    "folder": "10_PP",
+    "label": "Peperomia pellucida"
+  },
+  {
+    "class_idx": 5,
+    "folder": "12_GS",
+    "label": "Gliricidia sepium"
+  },
+  {
+    "class_idx": 6,
+    "folder": "14_CO",
+    "label": "Corchorus olitorius"
+  },
+  {
+    "class_idx": 7,
+    "folder": "16_MC",
+    "label": "Momordica charantia"
+  },
+  {
+    "class_idx": 8,
+    "folder": "18_EH",
+    "label": "Euphorbia hirta"
+  },
+  {
+    "class_idx": 9,
+    "folder": "20_CR",
+    "label": "Carmona retusa"
+  },
+  {
+    "class_idx": 10,
+    "folder": "22_MC_YB",
+    "label": "Mentha cordifolia"
+  },
+  {
+    "class_idx": 11,
+    "folder": "24_JC",
+    "label": "Jatropha curcas"
+  },
+  {
+    "class_idx": 12,
+    "folder": "26_OB",
+    "label": "Ocimum basilicum"
+  },
+  {
+    "class_idx": 13,
+    "folder": "28_NO",
+    "label": "Nerium oleander"
+  },
+  {
+    "class_idx": 14,
+    "folder": "30_LS",
+    "label": "Lagerstroemia speciosa"
+  },
+  {
+    "class_idx": 15,
+    "folder": "32_non_target_leaf",
+    "label": "non_target_leaf"
+  },
+  {
+    "class_idx": 16,
+    "folder": "34_not_a_leaf",
+    "label": "not_a_leaf"
+  }
+]
